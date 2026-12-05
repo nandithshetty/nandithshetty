@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Nishanth Shetty — Software Developer" />
+  <img src="./assets/hero.svg" width="100%" alt="Nishanth Shetty — Python &amp; Web Developer" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  full-stack &amp; GenAI developer in mangaluru. ex-intern @ softionik solutions, building scalable web apps &amp; AI tools.
+  python &amp; web developer in mangaluru. ex-intern @ softionik solutions, building full-stack apps &amp; AI tools.
 </p>
 
 ### the folders

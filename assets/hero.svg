@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296" role="img" aria-label="Nishanth Shetty - Software Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296" role="img" aria-label="Nishanth Shetty - Python &amp; Web Developer">
   <defs>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#E2E8F0" opacity="0.65" />
@@ -239,5 +239,5 @@
   </g>
 
   <!-- Subtitle -->
-  <text x="420" y="252" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#64748B">software developer · mangaluru · mca '26</text>
+  <text x="420" y="252" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#64748B">python &amp; web developer · mangaluru · mca '26</text>
 </svg>
