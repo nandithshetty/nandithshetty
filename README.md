@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://github.com/nandithshetty"><img src="assets/dock-github.svg" alt="github" title="github" width="72"></a>
   <a href="https://www.linkedin.com/in/nishanth-shetty-435a48291/"><img src="assets/dock-linkedin.svg" alt="linkedin" title="linkedin" width="72"></a>
-  <a href="mailto:nishanthshetty427@gmail.com"><img src="assets/dock-email.svg" alt="email" title="email" width="72"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nishanthshetty427@gmail.com"><img src="assets/dock-email.svg" alt="email" title="email" width="72"></a>
   <a href="https://github.com/nandithshetty?tab=repositories"><img src="assets/dock-repos.svg" alt="repositories" title="repositories" width="72"></a>
 </p>
 
