@@ -5,7 +5,7 @@ const USERNAME = process.env.GH_USERNAME || "nandithshetty";
 const OUT_PATH = path.resolve("assets/activity.svg");
 const SANS = "-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Helvetica,Arial,sans-serif";
 const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const LEVEL_COLORS = ["#ebedf0", "#bcd9fb", "#7db7f7", "#3d8ef0", "#1E5FD0"];
+const LEVEL_COLORS = ["#ebedf0", "#bbf7d0", "#6ee7b7", "#10b981", "#047857"];
 
 async function loadData() {
   const inputFile = process.argv[2];
@@ -114,7 +114,7 @@ function buildSvg(data) {
   const rightX = (gx + weeks.length * (CELL + GAP) - GAP).toFixed(1);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${total} GitHub contributions in the last year, a ${streak}-day streak">
-<defs><filter id="sh" x="-5%" y="-5%" width="110%" height="125%"><feDropShadow dy="8" stdDeviation="10" flood-color="#0a2a6e" flood-opacity=".16"/></filter>
+<defs><filter id="sh" x="-5%" y="-5%" width="110%" height="125%"><feDropShadow dy="8" stdDeviation="10" flood-color="#064e3b" flood-opacity=".15"/></filter>
 <clipPath id="cl"><rect x="${WX}" y="${WY}" width="${WW}" height="${WH}" rx="14"/></clipPath></defs>
 <style>
 .c{transform-box:fill-box;transform-origin:center;opacity:0;animation:pop 14s ease-out infinite backwards}

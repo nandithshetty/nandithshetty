@@ -4,7 +4,7 @@
 
 <p align="center">python &amp; full-stack developer based in mangaluru. I build websites, scalable apps, and clean UI/UX.</p>
 
-## the folders
+## featured work
 
 <p align="center">
   <a href="https://github.com/nandithshetty/CricketIQ"><img src="assets/folder-cricketiq.svg" alt="CricketIQ: full-stack AI cricket analytics platform" width="49%"></a>
@@ -17,15 +17,15 @@
 
 <p align="center"><sub>each card opens that repository on github.</sub></p>
 
-## the toolbox
+## tech stack
 
 <img src="assets/toolbox.svg" alt="Python, JavaScript, Java, C, React, Node.js, Express, Tailwind, MySQL, MongoDB, SQLite, Streamlit, OpenCV, Git, GitHub, Figma" width="100%">
 
-## lately
+## activity
 
 <img src="assets/activity.svg" alt="my GitHub contribution graph" width="100%">
 
-## say hi
+## connect
 
 <p align="center">
   <a href="https://github.com/nandithshetty"><img src="assets/dock-github.svg" alt="github" title="github" width="72"></a>
