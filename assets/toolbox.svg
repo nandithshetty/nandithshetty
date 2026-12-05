@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" role="img" aria-label="Tech stack toolbox">
+  <rect x="0.5" y="0.5" width="839" height="171" rx="18" fill="#0F172A" stroke="#1E293B" />
+  <g transform="translate(141, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#FACC15">Py</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Python</text>
+  </g>
+  <g transform="translate(213, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#F7DF1E" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">JS</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">JavaScript</text>
+  </g>
+  <g transform="translate(285, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#F97316">Java</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Java</text>
+  </g>
+  <g transform="translate(357, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#1D4ED8" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">C</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">C</text>
+  </g>
+  <g transform="translate(429, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#0F172A" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#38BDF8">React</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">React</text>
+  </g>
+  <g transform="translate(501, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#14532D" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#4ADE80">Node</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Node.js</text>
+  </g>
+  <g transform="translate(573, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#27272A" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#F4F4F5">ex</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Express</text>
+  </g>
+  <g transform="translate(645, 18)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#0F172A" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#22D3EE">TW</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Tailwind</text>
+  </g>
+  <g transform="translate(141, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#1E3A8A" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="800" fill="#FDBA74">SQL</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">MySQL</text>
+  </g>
+  <g transform="translate(213, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#064E3B" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="800" fill="#34D399">MDB</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">MongoDB</text>
+  </g>
+  <g transform="translate(285, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#60A5FA">Lite</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">SQLite</text>
+  </g>
+  <g transform="translate(357, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#450A0A" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#FB7185">St</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Streamlit</text>
+  </g>
+  <g transform="translate(429, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#38BDF8">CV</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">OpenCV</text>
+  </g>
+  <g transform="translate(501, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#431407" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="800" fill="#FB923C">Git</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Git</text>
+  </g>
+  <g transform="translate(573, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#18181B" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">GH</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">GitHub</text>
+  </g>
+  <g transform="translate(645, 90)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="#2E1065" stroke="#334155" stroke-width="1" />
+    <text x="27" y="32" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="800" fill="#E879F9">Fig</text>
+    <text x="27" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">Figma</text>
+  </g>
+</svg>
