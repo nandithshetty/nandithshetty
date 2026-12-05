@@ -1,4 +1,4 @@
-<a href="https://github.com/nandithshetty"><img src="assets/hero.svg" alt="Nishanth Shetty — Python &amp; Web Developer" width="100%"></a>
+<a href="https://github.com/nandithshetty"><img src="assets/hero.svg" alt="Nishanth Shetty, Python &amp; Web Developer" width="100%"></a>
 
 <p align="center"><img src="assets/now.svg" alt="mca @ nmamit '26 · 2 ieee papers · 1 indian patent · open to python &amp; web roles" width="100%"></p>
 
@@ -39,11 +39,11 @@
 <details>
 <summary>experience, publications &amp; older projects</summary>
 
-- **Full Stack Development Intern — Softionik Solutions (OPC) Pvt. Ltd., Mangalore** *(Jan – Feb 2026)*: Built *FinIntel*, a MERN-stack financial analytics dashboard with auth, RESTful APIs, MongoDB, CSV import/export, and Chart.js KPIs.
-- **Education**: MCA *(2024 – 2026)*, NMAM Institute of Technology, Karkala · BCA *(2021 – 2024)*, Canara College, Mangaluru.
-- **Indian Patent (Published)**: *A Gitagyaan Bhagavad Gita Learning System* — Application No. `202541128024 A`.
+- **Full Stack Development Intern, Softionik Solutions (OPC) Pvt. Ltd., Mangalore** *(Jan - Feb 2026)*: Built *FinIntel*, a MERN-stack financial analytics dashboard with auth, RESTful APIs, MongoDB, CSV import/export, and Chart.js KPIs.
+- **Education**: MCA *(2024 - 2026)*, NMAM Institute of Technology, Karkala · BCA *(2021 - 2024)*, Canara College, Mangaluru.
+- **Indian Patent (Published)**: *A Gitagyaan Bhagavad Gita Learning System* (Application No. `202541128024 A`).
 - **[IEEE InCoWoCo 2025](https://github.com/nandithshetty)**: *Innovative Approaches to Sentence Rephrasing in NLP*.
-- **[IEEE ICONAT 2026](https://github.com/nandithshetty/text-polarity-ensemble)**: *A Lightweight Ensemble Framework for Polarity Classification of Noisy Text Using TF–IDF and Classical Learners*.
+- **[IEEE ICONAT 2026](https://github.com/nandithshetty/text-polarity-ensemble)**: *A Lightweight Ensemble Framework for Polarity Classification of Noisy Text Using TF-IDF and Classical Learners*.
 - **[TuluNadu-Tourism-Analytics](https://github.com/nandithshetty/TuluNadu-Tourism-Analytics)**: tourism analytics in Python.
 - **[socialPulse](https://github.com/nandithshetty/socialPulse)**: social analytics project in Python.
 - **[resume-analyzer](https://github.com/nandithshetty/resume-analyzer)**: smart resume analyzer.

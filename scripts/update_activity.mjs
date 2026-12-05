@@ -126,7 +126,7 @@ function buildSvg(data) {
 <g filter="url(#sh)"><rect x="${WX}" y="${WY}" width="${WW}" height="${WH}" rx="14" fill="#fff"/></g>
 <g clip-path="url(#cl)"><rect x="${WX}" y="${WY}" width="${WW}" height="40" fill="#f6f6f8"/><rect x="${WX}" y="${WY + 39}" width="${WW}" height="1" fill="#000" fill-opacity=".07"/></g>
 <circle cx="${WX + 22}" cy="${WY + 20}" r="6.5" fill="#ff5f57" stroke="#000" stroke-opacity=".1"/><circle cx="${WX + 42}" cy="${WY + 20}" r="6.5" fill="#febc2e" stroke="#000" stroke-opacity=".1"/><circle cx="${WX + 62}" cy="${WY + 20}" r="6.5" fill="#28c840" stroke="#000" stroke-opacity=".1"/>
-<text x="${W / 2}" y="${WY + 25}" text-anchor="middle" font-family="${SANS}" font-size="13.5" font-weight="600" fill="#262626">git log — ${USERNAME}</text>
+<text x="${W / 2}" y="${WY + 25}" text-anchor="middle" font-family="${SANS}" font-size="13.5" font-weight="600" fill="#262626">git log · ${USERNAME}</text>
 ${stat(gx.toFixed(1), total.toLocaleString("en-US"), "contributions in the last year")}
 ${stat(W / 2, midBig, midSmall, "middle")}
 ${stat(rightX, `${bestDay.count}`, `best day, ${formatShortDate(bestDay.date)}`, "end")}
