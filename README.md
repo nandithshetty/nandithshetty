@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/now.svg" alt="mca @ nmamit '26 · 2 ieee papers · 1 indian patent · open to python &amp; web roles" width="100%"></p>
 
-<p align="center">python &amp; web developer in mangaluru. ex-intern @ softionik solutions, building full-stack apps &amp; AI tools.</p>
+<p align="center">python &amp; web developer in mangaluru. ex-intern @ softionik solutions, crafting websites, full-stack apps &amp; clean UI/UX.</p>
 
 ## the folders
 
